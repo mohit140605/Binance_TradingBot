@@ -1,0 +1,39 @@
+2026-07-07 14:57:33,143 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 14:58:45,416 - INFO - REQUEST  place_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 4.0}
+2026-07-07 14:58:45,830 - ERROR - API ERROR  place_order | status=401 code=-2014 msg=API-key format invalid.
+2026-07-07 15:12:14,928 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:12:34,347 - INFO - REQUEST  place_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 3.0}
+2026-07-07 15:12:34,573 - ERROR - API ERROR  place_order | status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-07 15:25:28,392 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:25:28,409 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 15:25:28,409 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:28:14,286 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:28:14,297 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 15:28:14,298 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:29:27,494 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:29:56,776 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:29:56,791 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 15:29:56,791 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:30:32,792 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:30:32,804 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-07-07 15:30:32,804 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:31:24,580 - INFO - FuturesClient initialised (testnet=True)
+2026-07-07 15:31:24,594 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:8080
+2026-07-07 15:31:24,594 - INFO - [33mPress CTRL+C to quit[0m
+2026-07-07 15:31:31,060 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:31] "GET / HTTP/1.1" 200 -
+2026-07-07 15:31:40,741 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:40] "GET / HTTP/1.1" 200 -
+2026-07-07 15:31:41,221 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:41] "GET /api/status HTTP/1.1" 200 -
+2026-07-07 15:31:41,286 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-07-07 15:31:56,239 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:56] "[31m[1mPOST /api/order HTTP/1.1[0m" 400 -
+2026-07-07 15:31:57,744 - INFO - 127.0.0.1 - - [07/Jul/2026 15:31:57] "[31m[1mPOST /api/order HTTP/1.1[0m" 400 -
+2026-07-07 15:32:05,519 - INFO - REQUEST  place_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 44.0, 'price': 44.0, 'timeInForce': 'GTC'}
+2026-07-07 15:32:05,913 - ERROR - API ERROR  place_order | status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-07 15:32:05,914 - INFO - 127.0.0.1 - - [07/Jul/2026 15:32:05] "[31m[1mPOST /api/order HTTP/1.1[0m" 400 -
+2026-07-07 15:32:07,146 - INFO - REQUEST  place_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 44.0, 'price': 44.0, 'timeInForce': 'GTC'}
+2026-07-07 15:32:07,302 - ERROR - API ERROR  place_order | status=401 code=-2015 msg=Invalid API-key, IP, or permissions for action
+2026-07-07 15:32:07,303 - INFO - 127.0.0.1 - - [07/Jul/2026 15:32:07] "[31m[1mPOST /api/order HTTP/1.1[0m" 400 -
